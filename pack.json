@@ -55,6 +55,12 @@
   },
   {
     "type": "DXVK",
+    "verName": "1.15.0-dyasync",
+    "verCode": "0",
+    "remoteUrl": "https://github.com/The412Banner/WinlatorWCPHub/releases/download/DXVK-SAREK-ASYNC/dxvk-sarek-dyasync-1.15.0.wcp"
+  },
+  {
+    "type": "DXVK",
     "verName": "1.9.4",
     "verCode": "0",
     "remoteUrl": "https://github.com/The412Banner/WinlatorWCPHub/releases/download/DXVK/dxvk-1.9.4.wcp"
